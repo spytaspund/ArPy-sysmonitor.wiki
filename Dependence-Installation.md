@@ -7,6 +7,7 @@ To build device, simply connect display to microcontroller:
 * SDA - A4
 * SCL - A5
 
+Also, you need to install LiquidCrystal_I2C. I use [this](https://drive.google.com/file/d/1itWuqAzpzlgkWmIHBRPxU15_nh7w7Bqm/view?usp=share_link) library.
 ***
 # Python
 To use python configuration tool, you need to install some libraries:
