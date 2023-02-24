@@ -17,4 +17,4 @@ It depends on the OS, USB cable, and drivers. Possible solutions:
 
 
 ***
-For this moment, that's all troubles. If it's not, write them in the `Issues` tab.
+At this moment, that's all troubles. If it's not, write them in the `Issues` tab.
